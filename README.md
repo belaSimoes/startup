@@ -42,7 +42,7 @@ Os dados ficam no navegador e não são compartilhados entre dispositivos. Limpa
 
 ## Gestão do trabalho
 
-Execução individual com adaptação de práticas do Scrum: planejamento, acompanhamento diário, revisão e retrospectiva. O Kanban do desenvolvimento deve ser criado no GitHub Projects, conforme a documentação. Ele é separado do quadro demonstrativo do produto.
+Execução individual com adaptação de práticas do Scrum: planejamento, acompanhamento diário, revisão e retrospectiva. O Kanban do desenvolvimento está no GitHub Projects: https://github.com/users/belaSimoes/projects/1 . Ele é separado do quadro demonstrativo do produto. Cada tarefa é uma issue, resolvida em uma branch própria e integrada por pull request.
 
 ## Autoria e apoio
 
