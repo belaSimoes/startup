@@ -1,17 +1,17 @@
 # Planejamento da startup Orbe
 
-## Organização individual
+## Equipe
 
-Participante: Isabela Cruz Simões. Todas as tarefas são atribuídas à mesma participante, separadas por função. Essa adaptação não substitui automaticamente a exigência de grupo: se o professor exigir mais integrantes, a execução individual depende da aceitação dele.
+O projeto é individual. A única integrante é Isabela Cruz Simões (belaSimoes no GitHub), que acumula as funções abaixo. Por isso todas as issues têm a mesma responsável, e a divisão do trabalho é feita por função e por tarefa, não por pessoa.
 
-| Função exercida | Responsabilidade |
-| --- | --- |
-| Produto | Definir público, problema, proposta e prioridades |
-| Facilitação do processo | Organizar quadro, acompanhar impedimentos e limitar trabalho em andamento |
-| Desenvolvimento | Revisar HTML, CSS e JavaScript; integrar alterações por branches |
-| Qualidade e publicação | Validar funcionamento, publicar e registrar evidências |
+| Função | Responsabilidade | Tarefas da Sprint 1 |
+| --- | --- | --- |
+| Produto | Definir público, problema, proposta e prioridades do backlog | #6 e #7 (backlog) |
+| Facilitação do processo | Organizar o quadro, acompanhar impedimentos e limitar o trabalho em andamento | #5 e #13 |
+| Desenvolvimento | Alterar HTML, CSS e JavaScript em branches e integrar por pull request | #1 |
+| Qualidade e publicação | Validar o funcionamento, publicar e documentar | #2, #3 e #4 |
 
-Não há integrantes fictícios. São responsabilidades acumuladas por uma pessoa, não uma equipe Scrum formal.
+Não há integrantes fictícios nem reuniões de equipe simuladas: o acompanhamento diário é um registro individual.
 
 ## Quadro Kanban
 
@@ -40,7 +40,8 @@ Objetivo: aplicar o fluxo de branches e pull requests, organizar o quadro Kanban
 | #2 | Registrar no README o endereço do site publicado | docs/link-do-site | #9 | Isabela | Concluído |
 | #3 | Atualizar o roteiro com o fluxo real de branches e deploy | docs/fluxo-git | #10 | Isabela | Concluído |
 | #4 | Validar o site publicado e preencher o checklist | docs/validacao | #11 | Isabela | Concluído |
-| #5 | Atualizar o planejamento: equipe, sprint e quadro | docs/planejamento | — | Isabela | Em andamento |
+| #5 | Atualizar o planejamento: equipe, sprint e quadro | docs/planejamento, docs/equipe-e-papeis | #12, #14 | Isabela | Concluído |
+| #13 | Fazer a revisão e a retrospectiva da Sprint 1 | docs/retrospectiva-sprint-1 | — | Isabela | A fazer |
 
 ## Backlog do produto
 
@@ -62,7 +63,7 @@ Itens ainda sem sprint, na coluna A fazer:
 
 **30/11/2026**
 Concluído: quadro Kanban criado; issues #1 a #7 abertas; issues #1 a #4 resolvidas em branches próprias e integradas por pull request; site validado na URL pública.
-Próximo passo: concluir a issue #5 e fazer a revisão e a retrospectiva da sprint.
+Próximo passo: fazer a revisão e a retrospectiva da sprint (issue #13).
 Impedimentos: nenhum.
 
 ### Retrospectiva — preencher ao encerrar a sprint
