@@ -13,50 +13,59 @@ Participante: Isabela Cruz Simões. Todas as tarefas são atribuídas à mesma p
 
 Não há integrantes fictícios. São responsabilidades acumuladas por uma pessoa, não uma equipe Scrum formal.
 
-## Sprint proposta — 3 dias de trabalho
+## Quadro Kanban
 
-Objetivo: publicar um site que explique a Orbe e permita experimentar um Kanban local.
+Quadro no GitHub Projects: https://github.com/users/belaSimoes/projects/1
 
-- Dia 1: revisar proposta e backlog, criar quadro e integrar estrutura HTML.
-- Dia 2: revisar apresentação e comportamento do Kanban; testar armazenamento e navegação.
-- Dia 3: corrigir problemas, publicar, revisar resultado e registrar retrospectiva.
+Colunas: A fazer, Em andamento, Em revisão e Concluído. Cada cartão é uma issue do repositório, com critério de aceite e branch indicados na descrição.
 
-Adapte as datas ao seu prazo real. Não registre eventos como realizados antes de executá-los.
+- A fazer: tarefa ainda não iniciada.
+- Em andamento: há uma branch em desenvolvimento para a tarefa.
+- Em revisão: o pull request está aberto, aguardando conferência.
+- Concluído: o pull request foi integrado à `main` e o critério de aceite foi conferido.
 
-## Backlog
+Limite de trabalho em andamento: uma tarefa por vez.
 
-| ID | Tarefa | Prioridade | Critério de aceite | Branch | Responsável |
+## Entrega inicial (antes do quadro)
+
+A primeira versão do site (estrutura, visual, Kanban local e publicação no GitHub Pages) foi enviada em 22/10/2026 diretamente na `main`, sem branches nem quadro. A partir da Sprint 1, toda alteração segue o fluxo descrito em docs/ENTREGA-E-DEPLOY.md.
+
+## Sprint 1 — 30/11/2026 a 04/12/2026
+
+Objetivo: aplicar o fluxo de branches e pull requests, organizar o quadro Kanban e validar o site publicado.
+
+| Issue | Tarefa | Branch | Pull request | Responsável | Situação em 30/11 |
 | --- | --- | --- | --- | --- | --- |
-| ORB-01 | Definir proposta e plano | Alta | Público, problema, solução e backlog documentados | docs/planejamento | Isabela |
-| ORB-02 | Estruturar o site | Alta | Seções da proposta, passos, demo e FAQ presentes; links internos válidos | feat/estrutura | Isabela |
-| ORB-03 | Aplicar layout responsivo | Alta | Conteúdo legível em celular e computador, sem rolagem horizontal | feat/visual | Isabela |
-| ORB-04 | Implementar Kanban local | Alta | Adicionar, mover, excluir e recarregar tarefas funciona | feat/kanban | Isabela |
-| ORB-05 | Validar e corrigir | Alta | Checklist de validação preenchido com resultados reais | fix/revisao | Isabela |
-| ORB-06 | Publicar no GitHub Pages | Alta | URL pública abre site com CSS, ícone e JavaScript | docs/entrega | Isabela |
+| #1 | Fechar a tag html da página inicial | fix/fechamento-html | #8 | Isabela | Concluído |
+| #2 | Registrar no README o endereço do site publicado | docs/link-do-site | #9 | Isabela | Concluído |
+| #3 | Atualizar o roteiro com o fluxo real de branches e deploy | docs/fluxo-git | #10 | Isabela | Concluído |
+| #4 | Validar o site publicado e preencher o checklist | docs/validacao | #11 | Isabela | Concluído |
+| #5 | Atualizar o planejamento: equipe, sprint e quadro | docs/planejamento | — | Isabela | Em andamento |
 
-## Kanban do desenvolvimento — GitHub Projects
+## Backlog do produto
 
-Crie um projeto com visualização Board chamado “Orbe — Desenvolvimento”. Configure o campo Status com: A fazer, Em andamento, Em revisão e Concluído. Se o modelo inicial tiver nomes diferentes, renomeie ou adicione as opções.
+Itens ainda sem sprint, na coluna A fazer:
 
-Crie seis issues no repositório usando as tarefas acima. No corpo de cada issue, copie o critério de aceite e indique a branch. Atribua cada issue a belaSimoes e adicione ao projeto. Mova o cartão conforme o trabalho real.
-
-Limite de trabalho em andamento: uma tarefa por vez. Em revisão significa que a implementação existe, mas ainda precisa passar pela conferência. Só conclua após atender o critério de aceite. Não mova tudo para concluído apenas porque recebeu os arquivos.
+| Issue | Tarefa |
+| --- | --- |
+| #6 | Permitir editar o título de uma tarefa |
+| #7 | Mover tarefas arrastando entre as colunas |
 
 ## Práticas de Scrum adaptadas
 
-- Planejamento: selecionar o objetivo e as tarefas desta sprint.
-- Acompanhamento diário individual: registrar o que fez, o próximo passo e impedimentos; não simular reunião de equipe.
-- Revisão: demonstrar a versão, executar testes e comparar com os critérios de aceite.
+- Planejamento: escolher o objetivo e as tarefas da sprint (milestone "Sprint 1" no repositório).
+- Acompanhamento diário: registrar o que foi feito, o próximo passo e os impedimentos.
+- Revisão: conferir a versão publicada contra os critérios de aceite.
 - Retrospectiva: registrar o que funcionou, o que dificultou e uma melhoria para a próxima sprint.
 
-### Registro diário — preencher após trabalhar
+### Registro diário
 
-Data:
-Concluído:
-Próximo passo:
-Impedimentos:
+**30/11/2026**
+Concluído: quadro Kanban criado; issues #1 a #7 abertas; issues #1 a #4 resolvidas em branches próprias e integradas por pull request; site validado na URL pública.
+Próximo passo: concluir a issue #5 e fazer a revisão e a retrospectiva da sprint.
+Impedimentos: nenhum.
 
-### Retrospectiva — preencher ao finalizar
+### Retrospectiva — preencher ao encerrar a sprint
 
 O que funcionou:
 O que dificultou:
@@ -64,4 +73,4 @@ O que mudaria na próxima sprint:
 
 ## Definition of Done
 
-Uma tarefa está concluída quando a alteração foi revisada, validada, commitada na branch, integrada à main e atualizada no quadro. Para ORB-06, também é necessário abrir a URL pública e verificar a versão publicada.
+Uma tarefa está concluída quando a alteração foi commitada em uma branch própria, conferida no pull request, integrada à main, verificada na URL pública e atualizada no quadro.
