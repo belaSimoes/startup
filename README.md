@@ -2,6 +2,10 @@
 
 Startup fictícia de organização de tarefas para autônomos, freelancers e pequenos negócios. Projeto acadêmico individual de Isabela Cruz Simões.
 
+## Site publicado
+
+https://belasimoes.github.io/startup/
+
 ## Proposta
 
 Problema: tarefas espalhadas em mensagens, anotações e memória dificultam a organização do trabalho autônomo.
@@ -20,7 +24,7 @@ Modelo de negócio hipotético: versão básica gratuita e, no futuro, assinatur
 
 ## Executar
 
-Abra index.html no navegador. Não precisa de npm ou instalação de dependências. Para publicar, siga docs/ENTREGA-E-DEPLOY.md.
+Abra index.html no navegador ou acesse o site publicado. Não precisa de npm ou instalação de dependências. O fluxo de branches e a publicação estão descritos em docs/ENTREGA-E-DEPLOY.md.
 
 ## Estrutura
 
